@@ -1,0 +1,11 @@
+{
+  "name": "sheets-apps-script-repair-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Working, tested Google Sheets and Apps Script repair demo for a follow-up tracker (fixture data only).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/repair.test.mjs",
+    "demo": "node demo/run-demo.mjs"
+  }
+}

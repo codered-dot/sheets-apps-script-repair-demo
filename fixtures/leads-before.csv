@@ -1,0 +1,8 @@
+Received,Name,Email,Status,FollowUp,Notes
+01.12.2026," Anna Meyer ","ANNA@example.com ",new,,asked about pricing
+2026-11-28,Ben Cole,ben@example.com,contacted,,call back
+31.11.2026,Bad Date,bad@example.com,new,,impossible day
+01.12.2026,Anna Meyer,anna@example.com,new,2026-12-04,newer duplicate
+28.11.2026,Ben Cole,ben@example.com,contacted,2026-12-01,older duplicate
+2026-12-02,Cara Diaz,carla@example.com,new,2026-12-05,ready
+2026-12-03,No Email,,new,,left blank on form
