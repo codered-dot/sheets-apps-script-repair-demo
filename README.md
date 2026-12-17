@@ -148,3 +148,13 @@ The guard gets a payload (`requestId` plus a `leads` array) and the current shee
 - The guard reduces specific classes of agent mistakes and injection text. It cannot stop every prompt injection, every bad agent, or an account owner who gives the agent direct edit access to the sheet. Access rights, backup and review still matter.
 - The 14 cases are a fixed regression suite. A real job adds cases for the client's own workflow, and the client gets the test file and the report.
 - The misuse tests use synthetic rows in a VM. No client data and no live Google account were used.
+
+## Work with me
+
+This repo is the public proof for **Agent-Proof Sheet**, a fixed-price service: I repair one Google Sheets + Apps Script workflow, add a guard where an agent writes, and run the 14-case misuse test on a copy with your columns.
+
+- Main offer: https://codered-dot.github.io/income-engine/freelance/agent-proof-sheet/ (Rescue €290 · Agent-Proof Sheet €690 · Back Office €1,290)
+- For AI receptionists and lead-response agencies that log calls or leads to Google Sheets: https://codered-dot.github.io/income-engine/freelance/agent-proof-lead-sheet/
+- Contact: codered.engine@gmail.com
+
+The guard is a library, not a complete deployed project. A paid job wires it to your entry point, tests it with your headers on a copy, and delivers the code, test file and per-case report.
