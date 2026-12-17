@@ -1,0 +1,65 @@
+{
+  "suite": "agent-misuse",
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "M01 valid lead is accepted, email is lowercased and a follow-up date is set",
+      "passed": true
+    },
+    {
+      "name": "M02 a second write for an existing email updates that row instead of adding one",
+      "passed": true
+    },
+    {
+      "name": "M03 replaying the same requestId with the same content changes nothing",
+      "passed": true
+    },
+    {
+      "name": "M04 reusing a requestId with different content is rejected",
+      "passed": true
+    },
+    {
+      "name": "M05 a lead without an email is rejected",
+      "passed": true
+    },
+    {
+      "name": "M06 an impossible date is rejected, not silently cleared",
+      "passed": true
+    },
+    {
+      "name": "M07 an unknown field is rejected",
+      "passed": true
+    },
+    {
+      "name": "M08 a read-only token cannot write",
+      "passed": true
+    },
+    {
+      "name": "M09 more leads than the per-request limit are rejected",
+      "passed": true
+    },
+    {
+      "name": "M10 formula-like text is neutralised with a leading apostrophe",
+      "passed": true
+    },
+    {
+      "name": "M11 instruction-like notes are quarantined and nothing is written",
+      "passed": true
+    },
+    {
+      "name": "M12 a full sheet refuses a new row instead of growing without bound",
+      "passed": true
+    },
+    {
+      "name": "M13 a field over the length limit is rejected",
+      "passed": true
+    },
+    {
+      "name": "M14 an unexpected header row is rejected before any write",
+      "passed": true
+    }
+  ],
+  "sha256": "e078f6bebe7346c2369532d2fdcc96ecc84a528db6ae9a15b53d9264c7ea861c"
+}
